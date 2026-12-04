@@ -10,7 +10,7 @@ real record of when advisories appeared and were cleared._
 
 | Package | Severity | Advisory | Fix |
 |---|---|---|---|
-| `cross-spawn` | critical | cross-spawn: Command injection on Windows when spawning batch files | yes |
+| `cross-spawn` | critical | cross-spawn: Command injection on Windows when spawning batch files; cross-spawn: Argument injection on Windows via backslashes before a double quote | yes |
 | `brace-expansion` | high | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service; brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion; brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion | yes |
 | `react-router` | high | React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering; React Router: Prototype Pollution via Vendored turbo-stream Deserializer; React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes | yes |
 | `source-map-js` | high | source-map-js allows event-loop denial of service through indexed source-map section offsets | yes |
