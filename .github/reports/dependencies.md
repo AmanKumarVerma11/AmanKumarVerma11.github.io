@@ -6,7 +6,7 @@ real record of when advisories appeared and were cleared._
 
 ## Vulnerabilities
 
-**7 vulnerabilitys** — 1 critical · 4 high · 2 moderate
+**8 vulnerabilitys** — 1 critical · 4 high · 3 moderate
 
 | Package | Severity | Advisory | Fix |
 |---|---|---|---|
@@ -17,6 +17,7 @@ real record of when advisories appeared and were cleared._
 | `vite` | high | launch-editor: escapeCmdArgs() omits % escaping on Windows; launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors; launch-editor: `fs.existsSync()` existence check can be bypassed on Windows; Vite: Cross origin script execution through Vite custom middleware; Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine; Vite: First 4 bytes of files outside of `server.fs` setting is exposed by `?vite-wasm-instance` | yes |
 | `postcss-selector-parser` | moderate | PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion | yes |
 | `react-router-dom` | moderate | via react-router | yes |
+| `semver` | moderate | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing | yes |
 
 ## Outdated direct dependencies
 
@@ -32,7 +33,7 @@ real record of when advisories appeared and were cleared._
 | `eslint` | 9.39.2 | 10.17.0 | major |
 | `eslint-plugin-react-hooks` | 5.2.0 | 7.1.1 | major |
 | `eslint-plugin-react-refresh` | 0.4.26 | 0.5.8 | minor/patch |
-| `fontkit` | 2.0.4 | 3.0.0 | major |
+| `fontkit` | 2.0.4 | 3.1.1 | major |
 | `globals` | 15.15.0 | 17.15.0 | major |
 | `postcss` | 8.5.26 | 8.5.35 | minor/patch |
 | `react` | 18.3.1 | 19.3.1 | major |
@@ -41,5 +42,5 @@ real record of when advisories appeared and were cleared._
 | `react-router-dom` | 7.18.3 | 7.18.7 | minor/patch |
 | `resend` | 6.25.0 | 6.45.0 | minor/patch |
 | `tailwindcss` | 3.4.19 | 4.3.5 | major |
-| `vite` | 8.2.2 | 8.4.3 | minor/patch |
+| `vite` | 8.2.2 | 8.4.4 | minor/patch |
 
