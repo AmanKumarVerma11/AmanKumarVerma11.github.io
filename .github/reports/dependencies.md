@@ -40,7 +40,7 @@ real record of when advisories appeared and were cleared._
 | `react-dom` | 18.3.1 | 19.3.1 | major |
 | `react-helmet-async` | 3.0.0 | 3.2.0 | minor/patch |
 | `react-router-dom` | 7.18.3 | 7.18.8 | minor/patch |
-| `resend` | 6.25.0 | 6.51.0 | minor/patch |
+| `resend` | 6.25.0 | 6.51.2 | minor/patch |
 | `tailwindcss` | 3.4.19 | 4.3.5 | major |
-| `vite` | 8.2.2 | 8.4.5 | minor/patch |
+| `vite` | 8.2.2 | 8.4.6 | minor/patch |
 
