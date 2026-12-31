@@ -6,13 +6,14 @@ real record of when advisories appeared and were cleared._
 
 ## Vulnerabilities
 
-**8 vulnerabilitys** — 2 critical · 3 high · 3 moderate
+**9 vulnerabilitys** — 2 critical · 4 high · 3 moderate
 
 | Package | Severity | Advisory | Fix |
 |---|---|---|---|
 | `cross-spawn` | critical | cross-spawn: Command injection on Windows when spawning batch files; cross-spawn: Argument injection on Windows via backslashes before a double quote; cross-spawn: Command injection on Windows when the command is not a plain program name or path | yes |
 | `vite` | critical | launch-editor: escapeCmdArgs() omits % escaping on Windows; launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors; launch-editor: `fs.existsSync()` existence check can be bypassed on Windows; Vite: Cross origin script execution through Vite custom middleware; Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine; Vite: First 4 bytes of files outside of `server.fs` setting is exposed by `?vite-wasm-instance`; Vite: Network-exposed development server permits remote code execution | yes |
 | `brace-expansion` | high | brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service; brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion; brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion | yes |
+| `js-yaml` | high | js-yaml: Uncontrolled Resource Consumption | yes |
 | `react-router` | high | React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering; React Router: Prototype Pollution via Vendored turbo-stream Deserializer; React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes | yes |
 | `source-map-js` | high | source-map-js allows event-loop denial of service through indexed source-map section offsets | yes |
 | `postcss-selector-parser` | moderate | PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion; postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion | yes |
@@ -40,7 +41,7 @@ real record of when advisories appeared and were cleared._
 | `react-dom` | 18.3.1 | 19.3.1 | major |
 | `react-helmet-async` | 3.0.0 | 3.2.0 | minor/patch |
 | `react-router-dom` | 7.18.3 | 7.18.8 | minor/patch |
-| `resend` | 6.25.0 | 6.51.2 | minor/patch |
+| `resend` | 6.25.0 | 6.51.3 | minor/patch |
 | `tailwindcss` | 3.4.19 | 4.3.5 | major |
 | `vite` | 8.2.2 | 8.4.6 | minor/patch |
 
